@@ -32,7 +32,6 @@
 - [Партнёрства и развитие проекта](#partnerships)
 - [Безопасность и честная игра](#security)
 - [FAQ](#faq)
-- [Будущие разделы Wiki](#future-wiki)
 
 ---
 
@@ -656,4 +655,4 @@ TikTak развивается: появляются новые часы, соб�
 
 Торговать и обмениваться:
 
-[Официальный маркетплейс TikTak](https://t.me/tiktak_chat_official/12744)![alt](url)
+[Официальный маркетплейс TikTak](https://t.me/tiktak_chat_official/12744)
